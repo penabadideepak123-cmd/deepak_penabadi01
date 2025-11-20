@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact – 100SMILES Dental Care</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="images/AdobeStock_298640195.jpeg" alt="100SMILES logo" class="logo">
+        <div class="brand-text"><h1>100SMILES Dental Care</h1></div>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="staff.html" class="nav-link">Staff</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="contact-info" class="contact-info">
+      <h2>Contact & Appointments</h2>
+      <p><strong>Address:</strong> 33 Fantail Street, Razole, Queensland</p>
+      <p><strong>Phone:</strong> <a href="tel:+61750005599">07 5000 5599</a> • <strong>Fax:</strong> 07 4567 9999</p>
+      <p><strong>Email:</strong> <a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></p>
+      <p><strong>Trading hours:</strong> Mon–Fri 8:30am–6:30pm • Sat–Sun 8:30am–1pm</p>
+
+      <p><strong>Announcements:</strong></p>
+      <ul>
+        <li><strong>20% discount on first visit when booking by email</strong></li>
+        <li><strong>Discount on Annual Dental Check-Up until March 31st (terms apply)</strong></li>
+      </ul>
+    </section>
+
+    <section id="appointment" class="appointment-form">
+        <h3>Book an Appointment</h3>
+        <form action="#" method="post" class="form" novalidate>
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your full name" required title="This field is mandatory">
+          
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="Enter your email" required title="This field is mandatory">
+          
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="Enter your phone number" required title="This field is mandatory">
+          
+            <label for="service">Requested service</label>
+            <select id="service" name="service" required title="Please select a service">
+              <option value="" disabled selected>Select a service</option>
+              <option>General check-up</option>
+              <option>Cleaning</option>
+              <option>Cosmetic consultation</option>
+              <option>Orthodontic consultation</option>
+              <option>Child dental visit</option>
+            </select>
+          
+            <label for="date">Preferred date</label>
+            <input id="date" name="date" type="date" required title="Please select a date">
+          
+            <label for="message">Notes (optional)</label>
+            <textarea id="message" name="message" rows="4" placeholder="Enter any notes" required title="Please enter some notes"></textarea>
+          
+            <button type="submit" class="btn-primary">Request appointment</button>
+          </form>
+          
+        <p class="small-note">This form is demo-only. To accept real bookings you need to connect it to a server/email handler.</p>
+      </section>
+      
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+        <div class="footer-contact">
+            <h4>100SMILES Dental Care</h4>
+            <p>33 Fantail Street, Razole, Queensland</p>
+            <p>Phone: <a href="tel:+61750005599">07 5000 5599</a> • Fax: 07 4567 9999</p>
+            <p>Email: <a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></p>
+          </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="staff.html">Staff</a>
+        <a href="about.html">About</a>
+    </div>
+    <div class="smallprint container"><p>© <span id="year4"></span> 100SMILES Dental Care</p></div>
+  </footer>
+
+  <script>document.getElementById('year4').textContent = new Date().getFullYear();</script>
+</body>
+</html>
